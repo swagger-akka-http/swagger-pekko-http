@@ -8,7 +8,7 @@ name := "swagger-pekko-http"
 val swaggerVersion = "2.2.56"
 val pekkoVersion = "2.0.0"
 val pekkoHttpVersion = "2.0.1"
-val jacksonVersion = "2.23.0"
+val jacksonVersion = "2.23.1"
 val slf4jVersion = "2.0.20"
 val scala213 = "2.13.18"
 
@@ -61,7 +61,7 @@ libraryDependencies ++= Seq(
   "org.scalatest" %% "scalatest" % "3.2.20" % Test,
   "io.github.json4s" %% "json4s-native" % "4.1.0" % Test,
   "jakarta.ws.rs" % "jakarta.ws.rs-api" % "3.0.0" % Test,
-  "joda-time" % "joda-time" % "2.15.1" % Test,
+  "joda-time" % "joda-time" % "2.15.2" % Test,
   "org.joda" % "joda-convert" % "3.0.1" % Test,
   "org.slf4j" % "slf4j-simple" % slf4jVersion % Test
 )
