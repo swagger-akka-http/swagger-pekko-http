@@ -6,7 +6,7 @@ organization := "com.github.swagger-akka-http"
 name := "swagger-pekko-http"
 
 val swaggerVersion = "2.2.56"
-val pekkoVersion = "2.0.0"
+val pekkoVersion = "2.1.0"
 val pekkoHttpVersion = "2.0.1"
 val jacksonVersion = "2.23.1"
 val slf4jVersion = "2.0.20"
